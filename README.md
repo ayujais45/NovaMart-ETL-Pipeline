@@ -221,6 +221,7 @@ The runner verifies configuration, incremental batch comparison, scorecard gener
 
 **Note:** The H–M runner does not independently execute a fresh warehouse load. The core warehouse loading process is handled separately by the existing ETL loading implementation.
 
+
 ## Team Contributions
 
 The project was developed collaboratively.
