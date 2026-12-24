@@ -1,0 +1,12 @@
+Quality Metric,Value
+Total Source Records,5000.0
+Valid Records,4824.0
+Rejected Records,176.0
+Data Quality Score (%),96.48
+Duplicate Order IDs,1.0
+Missing Values,0.0
+Invalid Quantities,1.0
+Invalid Unit Prices,1.0
+Invalid Customer References,1.0
+Invalid Product References,1.0
+Invalid Store References,1.0

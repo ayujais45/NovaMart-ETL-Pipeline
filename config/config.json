@@ -3,25 +3,33 @@
     "batch_name": "NovaMart_Day04",
 
     "source_files": {
-        "sales": "data/raw/sales_orders.csv",
-        "customers": "data/raw/customers.csv",
-        "products": "data/raw/products.csv",
-        "stores": "data/raw/stores.csv"
+        "sales": "data/sales_orders.csv",
+        "customers": "data/customers.csv",
+        "products": "data/products.csv",
+        "stores": "data/stores.csv"
     },
 
-    "second_batch": "data/batches/sales_orders_batch2.csv",
+    "second_batch": "data/sales_orders_batch2.csv",
 
     "database": {
         "host": "localhost",
         "port": 3306,
         "user": "root",
-        "password": "YOUR_PASSWORD",
         "database": "NovaMart_ETL_DB"
     },
 
     "validation": {
         "minimum_quantity": 1,
         "minimum_unit_price": 0,
-        "allow_negative_discount": false
+        "allow_negative_discount": false,
+        "allow_inactive_products": false
+    },
+
+    "output_files": {
+        "valid": "data/valid_sales_orders.csv",
+        "rejected": "rejected_sales_orders.csv",
+        "transformed": "data/transformed_sales_orders.csv",
+        "scorecard": "reports/scorecards/data_quality_scorecard.csv",
+        "run_summary": "reports/run_summaries/pipeline_run_summary.csv"
     }
 }

@@ -1,0 +1,2 @@
+run_id,status,start_time,end_time,source_count,valid_count,rejected_count,loaded_count,error_details,duration_seconds
+1,success,2026-12-24 15:06:32,2026-12-24 15:06:38,5000,4824,176,4824,,6.0
