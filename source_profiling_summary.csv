@@ -1,0 +1,5 @@
+dataset_name,total_rows,total_columns,total_null_values,duplicate_rows
+Sales Orders,5000,8,0,0
+Customers,500,5,0,0
+Products,150,5,0,0
+Stores,30,4,0,0

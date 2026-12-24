@@ -1,0 +1,151 @@
+product_id,product_name,category,standard_price,active_flag
+PROD0001,Smart Fitness Gear 1,Sports,9425.42,Y
+PROD0002,Smart Backpack 2,Electronics,23772.74,Y
+PROD0003,Smart Headphones 3,Electronics,18326.38,Y
+PROD0004,Smart Cookware 4,Beauty,15006.19,Y
+PROD0005,Eco Gadget 5,Home & Kitchen,3984.02,N
+PROD0006,Pro Lamp 6,Fashion,3983.42,Y
+PROD0007,Basic Lamp 7,Home & Kitchen,1545.34,Y
+PROD0008,Eco Lamp 8,Electronics,21667.65,Y
+PROD0009,Smart Notebook 9,Beauty,15067.36,Y
+PROD0010,Eco Backpack 10,Books,17730.72,Y
+PROD0011,Classic Lamp 11,Beauty,611.57,Y
+PROD0012,Smart Laptop Accessory 12,Books,24250.73,Y
+PROD0013,Pro Laptop Accessory 13,Beauty,20827.65,Y
+PROD0014,Eco Fitness Gear 14,Books,5386.46,Y
+PROD0015,Basic Fitness Gear 15,Electronics,4626.62,Y
+PROD0016,Premium Notebook 16,Books,4665.96,Y
+PROD0017,Pro Lamp 17,Grocery,7674.94,Y
+PROD0018,Pro Fitness Gear 18,Electronics,13165.96,Y
+PROD0019,Classic T-Shirt 19,Beauty,10854.86,Y
+PROD0020,Classic Headphones 20,Grocery,7350.9,Y
+PROD0021,Basic Backpack 21,Books,15334.75,Y
+PROD0022,Eco Notebook 22,Books,3572.54,Y
+PROD0023,Premium Lamp 23,Grocery,7373.69,Y
+PROD0024,Premium Backpack 24,Electronics,9221.78,Y
+PROD0025,Classic Headphones 25,Books,11455.6,Y
+PROD0026,Pro T-Shirt 26,Fashion,19650.67,Y
+PROD0027,Classic T-Shirt 27,Sports,5071.08,Y
+PROD0028,Premium Lamp 28,Books,12903.95,Y
+PROD0029,Smart Notebook 29,Grocery,14850.72,Y
+PROD0030,Eco Fitness Gear 30,Electronics,1255.66,Y
+PROD0031,Pro Bottle 31,Electronics,15227.47,Y
+PROD0032,Smart Backpack 32,Sports,4345.22,Y
+PROD0033,Classic Notebook 33,Electronics,1718.85,Y
+PROD0034,Pro Lamp 34,Home & Kitchen,23727.2,Y
+PROD0035,Eco Headphones 35,Sports,24144.2,Y
+PROD0036,Eco Bottle 36,Books,20228.9,Y
+PROD0037,Basic Cookware 37,Fashion,7684.19,Y
+PROD0038,Basic Bottle 38,Grocery,2531.13,Y
+PROD0039,Classic Bottle 39,Books,17137.09,Y
+PROD0040,Pro Bottle 40,Books,11059.24,Y
+PROD0041,Classic T-Shirt 41,Sports,3137.87,Y
+PROD0042,Pro Cookware 42,Electronics,12429.4,Y
+PROD0043,Premium Headphones 43,Sports,955.31,Y
+PROD0044,Smart Headphones 44,Beauty,22741.99,Y
+PROD0045,Smart Notebook 45,Sports,6542.88,Y
+PROD0046,Smart Fitness Gear 46,Beauty,16596.47,Y
+PROD0047,Basic Laptop Accessory 47,Beauty,7860.92,Y
+PROD0048,Eco Fitness Gear 48,Home & Kitchen,13049.21,N
+PROD0049,Eco T-Shirt 49,Books,13712.63,Y
+PROD0050,Basic T-Shirt 50,Home & Kitchen,4702.06,Y
+PROD0051,Premium Gadget 51,Fashion,24242.63,Y
+PROD0052,Classic Gadget 52,Books,19400.58,Y
+PROD0053,Pro Laptop Accessory 53,Fashion,23493.46,Y
+PROD0054,Classic Gadget 54,Electronics,22381.1,Y
+PROD0055,Basic Laptop Accessory 55,Fashion,14987.31,Y
+PROD0056,Classic Cookware 56,Sports,23054.59,Y
+PROD0057,Classic Cookware 57,Fashion,2302.55,Y
+PROD0058,Pro Headphones 58,Home & Kitchen,4979.17,Y
+PROD0059,Classic Cookware 59,Grocery,1225.2,Y
+PROD0060,Pro Backpack 60,Electronics,8200.05,Y
+PROD0061,Basic Bottle 61,Beauty,9777.45,Y
+PROD0062,Classic Notebook 62,Electronics,6855.86,Y
+PROD0063,Eco Cookware 63,Electronics,20735.39,Y
+PROD0064,Pro Fitness Gear 64,Beauty,8982.51,Y
+PROD0065,Pro Cookware 65,Beauty,7094.55,Y
+PROD0066,Classic Cookware 66,Books,13612.68,Y
+PROD0067,Basic Fitness Gear 67,Sports,3608.15,Y
+PROD0068,Classic Bottle 68,Books,20074.51,Y
+PROD0069,Basic Fitness Gear 69,Fashion,1955.39,Y
+PROD0070,Eco Notebook 70,Electronics,24673.47,Y
+PROD0071,Eco Cookware 71,Fashion,19328.67,Y
+PROD0072,Pro Cookware 72,Sports,5047.22,Y
+PROD0073,Premium Fitness Gear 73,Beauty,236.51,Y
+PROD0074,Smart Headphones 74,Grocery,20404.81,Y
+PROD0075,Eco Headphones 75,Beauty,17700.45,Y
+PROD0076,Eco Lamp 76,Grocery,18252.01,Y
+PROD0077,Smart Laptop Accessory 77,Sports,19304.4,Y
+PROD0078,Eco Notebook 78,Fashion,1942.79,Y
+PROD0079,Basic Laptop Accessory 79,Sports,9025.16,Y
+PROD0080,Eco Cookware 80,Home & Kitchen,2984.26,Y
+PROD0081,Pro T-Shirt 81,Sports,21591.14,Y
+PROD0082,Pro Bottle 82,Home & Kitchen,15619.75,Y
+PROD0083,Pro Headphones 83,Electronics,8338.69,Y
+PROD0084,Smart Lamp 84,Beauty,1681.67,Y
+PROD0085,Premium Gadget 85,Fashion,7842.77,Y
+PROD0086,Smart T-Shirt 86,Beauty,8196.39,Y
+PROD0087,Premium Cookware 87,Sports,18266.92,Y
+PROD0088,Smart Fitness Gear 88,Beauty,15974.82,Y
+PROD0089,Basic Laptop Accessory 89,Beauty,22191.48,Y
+PROD0090,Basic Backpack 90,Grocery,11857.62,Y
+PROD0091,Smart Backpack 91,Beauty,3077.02,Y
+PROD0092,Eco Cookware 92,Sports,17859.51,Y
+PROD0093,Basic Cookware 93,Sports,19043.31,Y
+PROD0094,Classic Cookware 94,Electronics,14075.36,Y
+PROD0095,Pro Notebook 95,Grocery,19296.85,Y
+PROD0096,Premium Lamp 96,Beauty,12395.0,Y
+PROD0097,Premium T-Shirt 97,Home & Kitchen,13115.57,Y
+PROD0098,Basic Fitness Gear 98,Home & Kitchen,10745.2,Y
+PROD0099,Eco Notebook 99,Sports,731.96,Y
+PROD0100,Premium Fitness Gear 100,Fashion,2785.6,Y
+PROD0101,Premium Cookware 101,Fashion,881.62,Y
+PROD0102,Eco Bottle 102,Electronics,15946.26,Y
+PROD0103,Classic Notebook 103,Grocery,7926.78,Y
+PROD0104,Pro Cookware 104,Books,12762.92,Y
+PROD0105,Eco Fitness Gear 105,Fashion,22698.31,Y
+PROD0106,Pro Notebook 106,Electronics,6306.63,Y
+PROD0107,Premium Laptop Accessory 107,Sports,10317.95,Y
+PROD0108,Classic Headphones 108,Electronics,18912.98,Y
+PROD0109,Eco Backpack 109,Beauty,5796.3,Y
+PROD0110,Smart Gadget 110,Home & Kitchen,2015.88,Y
+PROD0111,Basic Bottle 111,Fashion,7314.1,N
+PROD0112,Pro Lamp 112,Fashion,4113.57,Y
+PROD0113,Pro Cookware 113,Fashion,23249.4,Y
+PROD0114,Pro Fitness Gear 114,Beauty,20222.01,Y
+PROD0115,Premium T-Shirt 115,Beauty,15871.39,N
+PROD0116,Premium Headphones 116,Books,21799.24,Y
+PROD0117,Smart Lamp 117,Electronics,20111.24,Y
+PROD0118,Premium Bottle 118,Electronics,4744.78,Y
+PROD0119,Basic Backpack 119,Home & Kitchen,22324.61,Y
+PROD0120,Basic Fitness Gear 120,Sports,13529.16,Y
+PROD0121,Classic Notebook 121,Sports,20205.07,Y
+PROD0122,Pro Backpack 122,Home & Kitchen,22412.57,Y
+PROD0123,Classic Gadget 123,Sports,8017.6,Y
+PROD0124,Pro T-Shirt 124,Books,2839.4,Y
+PROD0125,Classic Bottle 125,Books,5774.81,Y
+PROD0126,Classic Gadget 126,Home & Kitchen,10734.41,Y
+PROD0127,Classic Cookware 127,Beauty,20468.39,Y
+PROD0128,Premium Notebook 128,Electronics,21532.05,Y
+PROD0129,Basic Lamp 129,Books,272.12,Y
+PROD0130,Classic Laptop Accessory 130,Home & Kitchen,12817.12,Y
+PROD0131,Smart Bottle 131,Sports,10492.95,N
+PROD0132,Pro Notebook 132,Books,5629.71,Y
+PROD0133,Eco Notebook 133,Sports,3083.77,Y
+PROD0134,Premium Fitness Gear 134,Electronics,8505.96,Y
+PROD0135,Smart Laptop Accessory 135,Fashion,23578.39,Y
+PROD0136,Premium Lamp 136,Sports,8147.08,Y
+PROD0137,Premium Laptop Accessory 137,Electronics,13017.41,Y
+PROD0138,Pro Gadget 138,Fashion,17604.88,Y
+PROD0139,Premium Headphones 139,Home & Kitchen,9153.74,Y
+PROD0140,Smart Laptop Accessory 140,Electronics,24297.35,Y
+PROD0141,Basic Gadget 141,Home & Kitchen,24064.9,Y
+PROD0142,Basic Bottle 142,Fashion,6368.63,Y
+PROD0143,Eco Laptop Accessory 143,Electronics,12480.99,Y
+PROD0144,Eco Laptop Accessory 144,Beauty,7591.17,Y
+PROD0145,Basic Notebook 145,Home & Kitchen,7191.81,Y
+PROD0146,Basic Gadget 146,Fashion,1017.52,Y
+PROD0147,Premium Cookware 147,Sports,15277.76,Y
+PROD0148,Basic T-Shirt 148,Books,12616.21,Y
+PROD0149,Eco Cookware 149,Beauty,1380.87,Y
+PROD0150,Basic Bottle 150,Beauty,7037.58,Y
