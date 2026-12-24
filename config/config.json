@@ -1,0 +1,27 @@
+
+{
+    "batch_name": "NovaMart_Day04",
+
+    "source_files": {
+        "sales": "data/raw/sales_orders.csv",
+        "customers": "data/raw/customers.csv",
+        "products": "data/raw/products.csv",
+        "stores": "data/raw/stores.csv"
+    },
+
+    "second_batch": "data/batches/sales_orders_batch2.csv",
+
+    "database": {
+        "host": "localhost",
+        "port": 3306,
+        "user": "root",
+        "password": "YOUR_PASSWORD",
+        "database": "NovaMart_ETL_DB"
+    },
+
+    "validation": {
+        "minimum_quantity": 1,
+        "minimum_unit_price": 0,
+        "allow_negative_discount": false
+    }
+}
