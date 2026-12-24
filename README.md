@@ -230,9 +230,6 @@ The project was developed collaboratively.
 - **Chalamsetty Nivas Krishna:** Incident analysis and related project components.
 - **Duttala Navadeep Reddy:** SQL database checks and related project components.
 
-## Repository
-
-GitHub: https://github.com/ayujais45/NovaMart-ETL-Pipeline
 
 ## Conclusion
 
